@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Block crawling of API routes, build artifacts, and internal pages
+Disallow: /api/
+Disallow: /booking-confirmed
+Disallow: /thank-you
+
+# Block AI training scrapers (2025+ best practice)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+# Sitemap — absolute URL required, must match canonical (www)
+Sitemap: https://www.minibusesliverpool.co.uk/sitemap.xml
